@@ -1,6 +1,6 @@
 import { createClient } from '@supabase/supabase-js';
 
-const supabaseUrl = "https://estgowwsgfuvskiohhiu.supabase.co";
-const supabaseAnonKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVzdGdvd3dzZ2Z1dnNraW9oaGl1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjIyNDIyNzUsImV4cCI6MjA3NzgxODI3NX0.6ychUX5MWedIAOfLbNJCtIyiH96PAbOxXMsoL5zf6qM";
+const supabaseUrl = "https://db.aimicrotechlink.com";
+const supabaseAnonKey = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJzdXBhYmFzZSIsImlhdCI6MTc3NDk4MzI0MCwiZXhwIjo0OTMwNjU2ODQwLCJyb2xlIjoiYW5vbiJ9.rnJ-NTkbn0wkOXIudW6RdlWto61bAunBR8PbORDngUY";
 
 export const supabase = createClient(supabaseUrl, supabaseAnonKey);
